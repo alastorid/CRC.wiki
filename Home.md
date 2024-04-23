@@ -195,6 +195,8 @@ ARM64EC + ARMv8 (64-bit) Family 8 Model D4B Revision   0, Qualcomm Technologies 
  Option aa: NotCRC - XOR 1 byte | 0x0000001b |  3944.2 MB/s | 7.89 bits/cycle
  Option ms:  ntdll!RtlCrc32     | 0xbc2c34d3 |  2561.3 MB/s | 5.12 bits/cycle
  Option ms2: RtlComputeCrc32    | 0x1d75653d |   371.2 MB/s | 0.74 bits/cycle
+ Option aa: naive __crc32d      | 0xe0608c97 | 23456.1 MB/s | 46.91 bits/cycle
+ Option aa: naive __crc32cd     | 0xa0b96c51 | 23043.3 MB/s | 46.09 bits/cycle
 --------------------------------|------------|---------------------------------
 ````
 
